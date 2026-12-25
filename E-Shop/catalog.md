@@ -1,6 +1,7 @@
 # Каталог Xiaomi
 
-- Xiaomi Redmi Note 13
-- Xiaomi Redmi 13C
-- Xiaomi 14
-- Xiaomi POCO X6
+- Xiaomi Redmi Note 17
+- Xiaomi Redmi 17C
+- Xiaomi 18
+- Xiaomi POCO X8
+черновик раздела
